@@ -6,7 +6,7 @@ AI-powered AWS DevOps copilot - Python agents on AWS SAM (serverless backend) to
 
 ## Why use this?
 
-Day-to-day AWS operations mean jumping between consoles, logs, metrics, and runbooks to answer simple questions and fix recurring issues. AWS DevOps Copilot brings that work into one automated, agent-driven backend: ask for help, and specialized Python agents inspect your AWS environment, explain what they find, and suggest or carry out the next step — instead of you stitching together CLI commands and dashboards by hand.
+Day-to-day AWS operations mean jumping between consoles, logs, metrics, and runbooks to answer simple questions and fix recurring issues. AWS DevOps Copilot brings that work into one automated, agent-driven backend: ask for help, and specialized Python agents inspect your AWS environment, explain what they find, and suggest or carry out the next step - instead of you stitching together CLI commands and dashboards by hand.
 
 ## Benefits
 
@@ -56,8 +56,8 @@ APIs          metrics       runbooks
 
 ## Repository contents
 
-- `aws-devops-copilot.zip` — the backend package: README, docs, SAM template, and Python agents.
-- `README.md` — this file.
+- `aws-devops-copilot.zip` - the backend package: README, docs, SAM template, and Python agents.
+- `README.md` - this file.
 
 ## Roadmap
 
