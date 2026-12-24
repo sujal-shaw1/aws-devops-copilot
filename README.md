@@ -1,6 +1,6 @@
 # AWS DevOps Copilot
 
-AI-powered AWS DevOps copilot — Python agents on AWS SAM (serverless backend) to automate, monitor, and troubleshoot cloud operations.
+AI-powered AWS DevOps copilot - Python agents on AWS SAM (serverless backend) to automate, monitor, and troubleshoot cloud operations.
 
 > **Status:** Backend only. This repository contains the serverless backend (AWS SAM template, Python agents, and docs) in `aws-devops-copilot.zip`. A frontend is planned as a separate project, so GitHub Pages is not enabled yet.
 
@@ -10,12 +10,12 @@ Day-to-day AWS operations mean jumping between consoles, logs, metrics, and runb
 
 ## Benefits
 
-- **Faster troubleshooting** — agents gather logs, metrics, and resource state in one pass, cutting time spent hunting across services.
-- **Less toil** — repetitive checks and routine operations are automated instead of done manually.
-- **Serverless and low-cost** — built on AWS SAM / Lambda, so it scales on demand and you pay only when it runs; no servers to patch or keep idle.
-- **Infrastructure as code** — the whole backend is defined in a SAM template, so deployments are repeatable, reviewable, and version-controlled.
-- **Extensible agents** — add a new Python agent for a new service or workflow without reworking the core.
-- **Safer operations** — consistent, auditable agent actions instead of ad-hoc console clicks.
+- **Faster troubleshooting** - agents gather logs, metrics, and resource state in one pass, cutting time spent hunting across services.
+- **Less toil** - repetitive checks and routine operations are automated instead of done manually.
+- **Serverless and low-cost** - built on AWS SAM / Lambda, so it scales on demand and you pay only when it runs; no servers to patch or keep idle.
+- **Infrastructure as code** - the whole backend is defined in a SAM template, so deployments are repeatable, reviewable, and version-controlled.
+- **Extensible agents** - add a new Python agent for a new service or workflow without reworking the core.
+- **Safer operations** - consistent, auditable agent actions instead of ad-hoc console clicks.
 
 ## Architecture
 
@@ -33,10 +33,10 @@ AWS service   Logs and      Docs /
 APIs          metrics       runbooks
 ```
 
-- **AWS SAM template** — defines the serverless backend (Lambda functions, API, IAM roles, and related resources) as infrastructure as code.
-- **Python agents** — focused Lambda functions, each handling a DevOps task or AWS service area.
-- **Docs** — project documentation included in the zip.
-- **Frontend** — not included in this package; it will live in a separate project and call this backend's API.
+- **AWS SAM template** - defines the serverless backend (Lambda functions, API, IAM roles, and related resources) as infrastructure as code.
+- **Python agents** - focused Lambda functions, each handling a DevOps task or AWS service area.
+- **Docs** - project documentation included in the zip.
+- **Frontend** - not included in this package; it will live in a separate project and call this backend's API.
 
 ## Demo / getting started
 
